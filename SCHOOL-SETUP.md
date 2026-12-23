@@ -5,7 +5,7 @@
 | School, short name, mascot, location | Kennedy Catholic High School, Kennedy Catholic, Lancers, Burien WA |
 | Program and seasons | Boys varsity lacrosse, 2026 only |
 | Brand palette | Sample navy #113565, red #CB1937, white, away #F3F5F8. Confirm official swatches before launch. |
-| Type | Barlow 600/700/800, Arial fallback. Uppercase 24px page titles with 3px tracking. |
+| Type | Roboto Slab 800 hero, 700 brand, headings and summary figures (Georgia fallback). Inter 600 navigation and player names, 400 body and 700 labels (Arial fallback). Uppercase 24px page titles with 3px tracking. |
 | Marks | Lancer on white, favicon from same asset. Obtain clean approved light and dark versions. |
 | Hero | [School artwork](https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/353/2026/12/01102951/Boys-Lacrosse-Final-2048x823.png), keep center action visible. Verify rights before official launch. |
 | League and team per season | [Sportability 50652 / 341647](https://secure.sportability.com/spx/Leagues/schedule.asp?LgID=50652&Filter=341647), Metro PV. Confirm historical names and exclude JV. |
